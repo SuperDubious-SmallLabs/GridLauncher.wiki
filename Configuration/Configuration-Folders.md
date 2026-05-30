@@ -2,7 +2,7 @@
 
 Gridlauncher supports separation of your homebrew apps and shortcuts into subfolders. The standard homebrew folder, /3ds, will be shown by default. This can be disabled if it is not used in the [grid options](Configuration-Grid-Options).
 
-Additional folders can be created by making subdirectories within /gridlauncher/folders. When Gridlauncher is opened, this folder will be created if it does not already exist. These subfolders will then be shown in the folder selection screen. For example, creating a folder in /gridlauncher/folders/Games will result in a Games folder showing in the folder selection screen.
+Additional folders can be created by making subdirectories within /3ds/gridlauncher/folders. When Gridlauncher is opened, this folder will be created if it does not already exist. These subfolders will then be shown in the folder selection screen. For example, creating a folder in /3ds/gridlauncher/folders/Games will result in a Games folder showing in the folder selection screen.
 
 Once subfolders have been created, homebrew apps and shortcuts can be added to them in the same way they would be added to the /3ds folder.
 

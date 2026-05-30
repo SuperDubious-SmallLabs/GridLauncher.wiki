@@ -4,5 +4,5 @@ Gridlauncher folders and themes all support the use of smdh icon files. Icons mu
 http://usuaris.tinet.cat/mark/smdh_creator/
 
 Locations and naming conventions for the icon files are as follows:
-* For theme icons, name the file 'theme.smdh' and place it inside the theme folder (e.g. '/gridlauncher/themes/mytheme/theme.smdh')
-* For folder icons, name the file 'folder.smdh' and place it inside the folder (e.g. '/gridlauncher/folders/myfolder/folder.smdh')
+* For theme icons, name the file 'theme.smdh' and place it inside the theme folder (e.g. '/3ds/gridlauncher/themes/mytheme/theme.smdh')
+* For folder icons, name the file 'folder.smdh' and place it inside the folder (e.g. '/3ds/gridlauncher/folders/myfolder/folder.smdh')
