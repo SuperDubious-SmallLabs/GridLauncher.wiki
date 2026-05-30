@@ -1,4 +1,4 @@
-##Navigation
+## Navigation
 - [Home](Home)
   - [FAQ](Home-FAQ)
   - [Bugs and Contributing](Home-Contributing)
